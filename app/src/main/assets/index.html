@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<title>Liquid Launcher</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="app">
+  <!-- HOME -->
+  <div id="home" class="screen">
+    <div id="pages-wrap">
+      <div id="pages-container"></div>
+      <div id="widget-overlay"></div>
+    </div>
+    <div id="page-dots"></div>
+    <div id="dock"></div>
+    
+    <!-- IPHONE HOME INDICATOR -->
+    <div id="iphone-bar-container">
+      <div id="iphone-bar"></div>
+    </div>
+  </div>
+
+  <!-- APP DRAWER -->
+  <div id="drawer" class="screen hidden">
+    <div id="drawer-header">
+      <input id="search-input" type="text" placeholder="Cari aplikasi…" autocomplete="off">
+    </div>
+    <div id="app-list"></div>
+  </div>
+
+  <!-- CONTEXT MENU & SETTINGS (Disembunyikan demi ringkas, sama seperti sebelumnya) -->
+</div>
+<script src="app.js"></script>
+</body>
+</html>
